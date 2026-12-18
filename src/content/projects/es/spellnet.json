@@ -1,0 +1,50 @@
+{
+  "id": "6",
+  "title": "SpellNet",
+  "description": "Aplicación de visión por computadora para el reconocimiento de fingerspelling en Libras y ASL en tiempo real.",
+  "image": "/projects/spellnet/spellnet.png",
+  "category": "Visión Computacional",
+  "iconType": "CNN",
+  "date": "2024-04-05",
+  "language": "es",
+  "technologies": ["Visión Computacional", "Reconocimiento de señas", "CNN"],
+  "github": "https://github.com/gruporaia/SpellNet",
+  "references": [
+    {
+      "title": "Presentación en la Conferencia RAIA 2025",
+      "url": "https://youtu.be/KgYL-CT5AG8",
+      "type": "link"
+    },
+    {
+      "title": "Dataset y modelos en Hugging Face",
+      "url": "https://huggingface.co/collections/RAIA-BRASIL/spellnet-689240b4bc880f2f7652b206",
+      "type": "link"
+    }
+  ],
+  "meta": {
+    "technologies": ["Visión Computacional", "Reconocimiento de señas", "CNN"],
+    "team": [
+      {
+        "linkedin": "https://www.linkedin.com/in/cec%C3%ADlia-nunes-sedenho-305059255/pt"
+      },
+      {
+        "linkedin": "https://www.linkedin.com/in/daniel-carvalho-aba61717a/"
+      },
+      {
+        "linkedin": "https://www.linkedin.com/in/joão-pedro-viguini-1829281bb"
+      },
+      {
+        "linkedin": "https://www.linkedin.com/in/gabriel-campanelli-iamato/"
+      },
+      {
+        "linkedin": "https://www.linkedin.com/in/matheushrv"
+      },
+      {
+        "linkedin": "https://www.linkedin.com/in/samuel-rubens-souza-oliveira-82a7ab206/"
+      }
+    ]
+  },
+  "slug": "spellnet",
+  "order": 1,
+  "body": "<div><h2>Resumen del Proyecto</h2><p>SpellNet es una aplicación de visión por computadora para el reconocimiento y validación en tiempo real de fingerspelling en Libras y ASL. Los usuarios pueden realizar gestos con las manos representando letras y recibir retroalimentación instantánea de un modelo entrenado específicamente para este fin. El proyecto es una colaboración entre el grupo RAIA y la edtech SignLink.</p><h3>Características Principales</h3><ul><li>Reconocimiento en tiempo real de fingerspelling en Libras y ASL</li><li>Interfaz interactiva con validación visual de gestos</li><li>Creación de datasets personalizados para alfabetos en lengua de señas</li></ul><h3>Tecnologías Utilizadas</h3><p>El proyecto fue desarrollado utilizando:</p><ul><li>Redes neuronales convolucionales (CNN)</li><li>Técnicas de preprocesamiento de imágenes</li><li>Streamlit y FastAPI</li></ul><h3>Resultados</h3><p>El modelo final logró una precisión del 90% para Libras y 79% para ASL. Se construyeron dos conjuntos de datos personalizados con 3700 y 5000 imágenes por clase. La aplicación permite reconocimiento en tiempo real y validación visual de los gestos realizados por los usuarios.</p></div>"
+}

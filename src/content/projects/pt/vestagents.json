@@ -1,0 +1,78 @@
+{
+  "id": "7",
+  "title": "VestAgents",
+  "description": "Ferramenta multiagente para geração de questões de vestibular com uso de LLMs e RAG.",
+  "image": "/projects/vestagents/vestagents.png",
+  "category": "Agentes de IA",
+  "iconType": "RAG",
+  "date": "2024-03-20",
+  "language": "pt",
+  "technologies": ["LLM", "Agentes", "RAG", "Few-shot", "Web scraping"],
+  "references": [
+    {
+      "title": "Apresentação na Conferência RAIA 2025",
+      "url": "https://youtu.be/xTRNztX_wkU",
+      "type": "link"
+    },
+    {
+      "title": "Repositório GitHub",
+      "url": "https://github.com/gruporaia/vestagents",
+      "type": "link"
+    },
+    {
+      "title": "Dataset de questões",
+      "url": "https://huggingface.co/collections/RAIA-BRASIL/vestagents-6889519bcae066088a40faae",
+      "type": "link"
+    }
+  ],
+  "meta": {
+    "technologies": ["LLM", "Agentes", "RAG", "Few-shot", "Web scraping"],
+    "team": [
+      {
+        "name": "Álvaro José Lopes",
+        "role": "Desenvolvedor",
+        "image": "/team/vestagents/alvaro.png",
+        "bio": "Atuou na implementação de um agente de prompt few-shot.",
+        "linkedin": "https://br.linkedin.com/in/alvaro-jose-lopes-604360160"
+      },
+      {
+        "name": "Artur De Vlieger",
+        "role": "Desenvolvedor",
+        "image": "/team/vestagents/artur.png",
+        "bio": "Atuou na implementação de um agente de prompt few-shot.",
+        "linkedin": "https://www.linkedin.com/in/artur-de-vlieger-336829252/"
+      },
+      {
+        "name": "Fabrício Salomon",
+        "role": "Desenvolvedor",
+        "image": "/team/vestagents/fabricio.png",
+        "bio": "Implementou agente de busca e participou da avaliação.",
+        "linkedin": "https://br.linkedin.com/in/fabr%C3%ADcio-salomon"
+      },
+      {
+        "name": "Letícia Marchezi",
+        "role": "Gerente",
+        "image": "/team/vestagents/leticia.png",
+        "bio": "Gerenciou o time, criou agentes gerais e contribuiu na avaliação.",
+        "linkedin": "https://br.linkedin.com/in/letmarchezi"
+      },
+      {
+        "name": "Luís Jorge",
+        "role": "Desenvolvedor",
+        "image": "/team/vestagents/luis.png",
+        "bio": "Implementou agente de busca por questões.",
+        "linkedin": "https://www.linkedin.com/in/luis-felipe-jorge/"
+      },
+      {
+        "name": "Otávio Coletti",
+        "role": "Desenvolvedor",
+        "image": "/team/vestagents/otavio.png",
+        "bio": "Implementou agente de web scraping para textos de apoio.",
+        "linkedin": "https://www.linkedin.com/in/ot%C3%A1viocoletti-012"
+      }
+    ]
+  },
+  "slug": "vestagents",
+  "order": 4,
+  "body": "<div><h2>Visão Geral do Projeto</h2><p>O VestAgents é uma ferramenta de geração de questões inéditas para vestibulares brasileiros, baseada em Large Language Models (LLMs). Utiliza abordagens como Recuperação Aumentada por Geração (RAG), few-shot prompting e web scraping para contextualizar e personalizar a criação das questões. O projeto é desenvolvido com apoio da edtech PICO.</p><h3>Principais Características</h3><ul><li>Geração automática de questões de vestibulares brasileiros</li><li>Contextualização baseada em textos da web</li><li>Consulta a banco especializado de questões passadas</li><li>Orquestração multi-agente com fluxos distintos</li></ul><h3>Tecnologias Utilizadas</h3><p>O projeto foi desenvolvido utilizando:</p><ul><li>Crew.ai</li><li>Serper (para scraping)</li><li>GPT-4o como juiz avaliador</li></ul><h3>Resultados</h3><p>O sistema demonstrou desempenho superior à geração direta via LLM (GPT-4o-mini), com 62% de preferência frente a 26% para LLM puro, segundo avaliação por LLM as a judge com critérios como clareza, contextualização e qualidade dos distratores.</p></div>"
+}

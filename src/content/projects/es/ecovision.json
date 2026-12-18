@@ -1,0 +1,33 @@
+{
+  "id": "3",
+  "title": "EcoVision",
+  "description": "EcoVision aplica visión por computadora para seguridad en la clasificación de residuos, identificando objetos peligrosos en tiempo real.",
+  "image": "/projects/ecovision/ecovision.png",
+  "category": "Visión Computacional",
+  "iconType": "Computer Vision",
+  "date": "2025-05-19",
+  "language": "es",
+  "technologies": ["YOLO v11", "Computer Vision"],
+  "featured": false,
+  "github": "https://github.com/gruporaia/EcoVision",
+  "meta": {
+    "technologies": ["YOLO v11", "Computer Vision"],
+    "team": [
+      {
+        "github": "https://github.com/Deflyer"
+      },
+      {
+        "github": "https://github.com/sb-lucas"
+      },
+      {
+        "github": "https://github.com/GusSampaio"
+      },
+      {
+        "github": "https://github.com/PedroLFigueiredo"
+      }
+    ]
+  },
+  "slug": "ecovision",
+  "order": 7,
+  "body": "<div><h2>Visión General del Proyecto</h2><p>EcoVision es un proyecto que busca aplicar técnicas de visión por computadora para aumentar la seguridad en el proceso de clasificación de residuos. Utilizando un modelo de la familia YOLO v11, la solución es capaz de identificar en tiempo real objetos potencialmente peligrosos que aparecen en las cintas transportadoras de reciclaje — como materiales punzantes, inflamables o electrónicos desechados incorrectamente.</p><h3>Fase Actual</h3><p>Actualmente, el proyecto está en fase de implementación y pruebas de infraestructura en la Cooperativa Acácia (Araraquara, SP).</p></div>"
+}

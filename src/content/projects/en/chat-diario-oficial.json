@@ -1,0 +1,59 @@
+{
+  "id": "1",
+  "title": "Official Gazette Chat",
+  "description": "The Official Gazette Chat is an end-to-end solution that optimizes search in large textual databases, such as the Official Gazette of Belo Horizonte, using Retrieval Augmented Generation (RAG). It assists civil servants and professionals in navigating extensive documents, providing efficient searches and saving time.",
+  "image": "/projects/chat-diario-oficial/chat-diario-oficial.png",
+  "category": "Text Processing",
+  "iconType": "RAG",
+  "date": "2024-02-15",
+  "language": "en",
+  "technologies": ["NLP", "Data Engineering", "RAG", "LLM"],
+  "github": "https://github.com/gruporaia/Chat-Diario-Oficial",
+  "meta": {
+    "technologies": ["NLP", "Data Engineering", "RAG", "LLM"],
+    "team": [
+      {
+        "name": "Alvaro Jose Lopes",
+        "role": "Developer",
+        "image": "/team/chat-diario-oficial/alvaro-jose-lopes.png",
+        "bio": "Contributed to the data ingestion stage, from design to implementation.",
+        "linkedin": "https://www.linkedin.com/in/alvaro-jose-lopes/"
+      },
+      {
+        "name": "Bernardo Marques Costa",
+        "role": "Developer",
+        "image": "/team/chat-diario-oficial/bernardo-marques-costa.png",
+        "bio": "Worked on the design and implementation of the tool, from data ingestion to creating the final application.",
+        "linkedin": "https://www.linkedin.com/in/bernardo-marques-costa/",
+        "github": "https://github.com/bmarquescost"
+      },
+      {
+        "name": "Cecília Nunes Sedenho",
+        "role": "Developer",
+        "image": "/team/cecilia-nunes-sedenho.png",
+        "bio": "Contributed with testing different language models and integration between data ingestion and model interaction.",
+        "linkedin": "https://www.linkedin.com/in/cec%C3%ADlia-nunes-sedenho-305059255/",
+        "github": "https://github.com/HeNunes"
+      },
+      {
+        "name": "Laura Fernandes Camargos",
+        "role": "Developer",
+        "image": "/team/chat-diario-oficial/laura-fernandes-camargos.png",
+        "bio": "Worked on testing RAG configurations and implementing the frontend of the final application.",
+        "linkedin": "https://www.linkedin.com/in/laura-fernandes-camargos-a26b89246/",
+        "github": "https://github.com/laurafcamargos"
+      },
+      {
+        "name": "Pedro Augusto Monteiro Delgado",
+        "role": "Manager",
+        "image": "/team/pedro-augusto-monteiro-delgado.png",
+        "bio": "Managed the team and project, in addition to contributing to application testing.",
+        "linkedin": "https://www.linkedin.com/in/pedroamdelgado",
+        "github": "https://github.com/DelgadoPedro"
+      }
+    ]
+  },
+  "slug": "chat-diario-oficial",
+  "order": 6,
+  "body": "<div><h2>Project Overview</h2><p>The Official Gazette Chat is an end-to-end solution developed to optimize the search for information in extensive textual databases, such as the Official Gazette of Belo Horizonte Municipality (MG). Using Retrieval Augmented Generation (RAG) concepts, this project aims to assist public servants and professionals who need to navigate through extensive documents daily, providing an efficient search experience and saving time.</p><h3>Key Features</h3><ul><li>Collection and processing of Official Gazette documents</li><li>Information retrieval based on user questions</li><li>Response generation using language models</li><li>Interactivity via chatbot with visual interface</li></ul><h3>Technologies Used</h3><p>The project was developed using:</p><ul><li>Text processing and storage tools</li><li>LLM integration</li><li>RAG (Retrieval Augmented Generation) techniques</li></ul><h3>Results</h3><p>The application was developed as a proof of concept and still requires improvements to enhance its efficiency and usability. Testing of this tool was conducted internally and also with employees of the Belo Horizonte City Hall, allowing validation of its operation in a real environment.</p></div>"
+}

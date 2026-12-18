@@ -1,0 +1,42 @@
+{
+  "id": "4",
+  "title": "TTS-AutoTuning",
+  "description": "Este proyecto involucra la creación de una aplicación para automatizar el proceso de fine-tuning de modelos text-to-speech a partir de audios en portugués.",
+  "image": "/projects/tts-autotuning/tts-autotuning.png",
+  "category": "Text-to-speech",
+  "iconType": "RAG",
+  "date": "2025-06-14",
+  "language": "es",
+  "technologies": ["Text-to-speech", "Procesamiento de audio"],
+  "github": "http://github.com/gruporaia/TTS-AutoTuning",
+  "references": [
+    {
+      "title": "Presentación en la Conferencia RAIA 2025",
+      "url": "https://youtu.be/A6KlBExCb_4",
+      "type": "link"
+    }
+  ],
+  "meta": {
+    "technologies": ["Automatización", "Procesamiento de audio", "Fine-tuning"],
+    "team": [
+      {
+        "linkedin": "https://www.linkedin.com/in/ant%C3%B4nio-carlos-micheli-b10bb4289"
+      },
+      {
+        "linkedin": "https://www.linkedin.com/in/arthur-ramos-9b81b9201/"
+      },
+      {
+        "linkedin": "https://www.linkedin.com/in/caio-petroncini-7105941aa/"
+      },
+      {
+        "linkedin": "https://www.linkedin.com/in/lucas-de-souza-brand%C3%A3o-590b1228b"
+      },
+      {
+        "linkedin": "https://www.linkedin.com/in/pedro-soares-b3625b238/"
+      }
+    ]
+  },
+  "slug": "tts-autotuning",
+  "order": 2,
+  "body": "<div><h2>Resumen del Proyecto</h2><p>Actualmente, los modelos de inteligencia artificial permiten la clonación de voz de cualquier persona utilizando un audio corto de referencia. Sin embargo, algunas características pueden no reproducirse tan bien, como acentos, pronunciación de vocabulario específico, timbre, efectos de voz, etc.</p><p>Para abordar este problema, se puede realizar ajuste fino en estos modelos, permitiendo que aprendan con más ejemplos. Sin embargo, este proceso es muy laborioso e involucra varias subtareas. Pensando en eso, este proyecto se propone simplificar este escenario desarrollando una automatización del ajuste fino para modelos de texto a voz.</p><h3>Características Principales</h3><ul><li>Generador de conjuntos de datos a partir de audio bruto en portugués</li><li>Normalizador de textos en lengua portuguesa</li><li>Evaluación de resultados de modelos mediante métricas de calidad y naturalidad del habla</li><li>Ejemplo de ajuste fino con el modelo XTTS-v2 en portugués</li><li>Ejemplo de ajuste fino con el modelo Orpheus-TTS en inglés</li><li>Interfaz interactiva para la manipulación de los componentes del proyecto</li></ul><h3>Tecnologías Utilizadas</h3><p>El proyecto fue desarrollado utilizando:</p><ul><li>Modelos de texto a voz (XTTS-v2 y Orpheus)</li><li>Técnicas de procesamiento de audio usando Python</li><li>Métricas de evaluación de síntesis de audio (SECS, UMOR y CER)</li></ul><h3>Resultados</h3><p>Como resultado, se produjo una aplicación con un marco automático de ajuste fino para modelos de texto a voz a partir de audio en portugués. También se creó la biblioteca TTS-Utils con módulos reutilizables para otros contextos de texto a voz.</p></div>"
+}

@@ -1,0 +1,74 @@
+{
+  "id": "6",
+  "title": "SpellNet",
+  "description": "Computer vision application for real-time fingerspelling recognition in Libras and ASL.",
+  "image": "/projects/spellnet/spellnet.png",
+  "category": "Computer Vision",
+  "iconType": "CNN",
+  "date": "2024-04-05",
+  "language": "en",
+  "technologies": ["Computer Vision", "Sign Recognition", "CNN"],
+  "github": "https://github.com/gruporaia/SpellNet",
+  "references": [
+    {
+      "title": "RAIA Conference 2025 Presentation",
+      "url": "https://youtu.be/KgYL-CT5AG8",
+      "type": "link"
+    },
+    {
+      "title": "Dataset and models on Hugging Face",
+      "url": "https://huggingface.co/collections/RAIA-BRASIL/spellnet-689240b4bc880f2f7652b206",
+      "type": "link"
+    }
+  ],
+  "meta": {
+    "technologies": ["Computer Vision", "Sign Recognition", "CNN"],
+    "team": [
+      {
+        "name": "Cecilia Nunes",
+        "role": "Manager",
+        "image": "/team/spellnet/cecilia.jpg",
+        "bio": "Managed the team and worked on video preprocessing for dataset creation.",
+        "linkedin": "https://www.linkedin.com/in/cec%C3%ADlia-nunes-sedenho-305059255/pt"
+      },
+      {
+        "name": "Daniel Dantas",
+        "role": "Developer",
+        "image": "/team/spellnet/daniel.jpg",
+        "bio": "Worked on implementing and tuning the recognition model.",
+        "linkedin": "https://www.linkedin.com/in/daniel-carvalho-aba61717a/"
+      },
+      {
+        "name": "João Pedro Viguini",
+        "role": "Developer",
+        "image": "/team/spellnet/joao-viguini.jpg",
+        "bio": "Worked on implementing and tuning the recognition model.",
+        "linkedin": "https://www.linkedin.com/in/joão-pedro-viguini-1829281bb"
+      },
+      {
+        "name": "Gabriel Iamato",
+        "role": "Developer",
+        "image": "/team/spellnet/gabriel-iamato.jpg",
+        "bio": "Responsible for dataset preprocessing.",
+        "linkedin": "https://www.linkedin.com/in/gabriel-campanelli-iamato/"
+      },
+      {
+        "name": "Matheus Vicente",
+        "role": "Developer",
+        "image": "/team/spellnet/matheus-vicente.jpg",
+        "bio": "Responsible for dataset preprocessing.",
+        "linkedin": "https://www.linkedin.com/in/matheushrv"
+      },
+      {
+        "name": "Bernardo Marques",
+        "role": "Developer",
+        "image": "/team/spellnet/bernardo.jpg",
+        "bio": "Implemented the interface for real-time recognition.",
+        "linkedin": "https://www.linkedin.com/in/bernardo-marques-costa/"
+      }
+    ]
+  },
+  "slug": "spellnet",
+  "order": 1,
+  "body": "<div><h2>Project Overview</h2><p>SpellNet is a computer vision application for real-time recognition and validation of fingerspelling in both Brazilian Sign Language (Libras) and American Sign Language (ASL). Users can perform hand gestures representing letters and receive instant feedback from a deep learning model trained for this purpose. The project is a collaboration between the RAIA group and the edtech SignLink.</p><h3>Main Features</h3><ul><li>Real-time recognition of fingerspelling in Libras and ASL</li><li>Interactive interface with gesture validation</li><li>Custom dataset creation for sign language alphabets</li></ul><h3>Technologies Used</h3><p>The project was developed using:</p><ul><li>Convolutional Neural Networks (CNN)</li><li>Image preprocessing techniques</li><li>Streamlit and FastAPI</li></ul><h3>Results</h3><p>The model achieved 90% accuracy for Libras and 79% for ASL. Two dedicated datasets were created, with 3700 and 5000 images per class, respectively. The resulting application enables real-time recognition and visual validation of user-performed signs.</p></div>"
+}

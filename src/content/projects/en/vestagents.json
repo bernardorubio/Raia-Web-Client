@@ -1,0 +1,78 @@
+{
+  "id": "7",
+  "title": "VestAgents",
+  "description": "Multi-agent tool for generating Brazilian university entrance exam questions using LLMs and RAG.",
+  "image": "/projects/vestagents/vestagents.png",
+  "category": "AI Agents",
+  "iconType": "RAG",
+  "date": "2024-03-20",
+  "language": "en",
+  "technologies": ["LLM", "Agents", "RAG", "Few-shot", "Web scraping"],
+  "references": [
+    {
+      "title": "RAIA Conference 2025 Presentation",
+      "url": "https://youtu.be/xTRNztX_wkU",
+      "type": "link"
+    },
+    {
+      "title": "GitHub Repository",
+      "url": "https://github.com/gruporaia/vestagents",
+      "type": "link"
+    },
+    {
+      "title": "Questions Dataset",
+      "url": "https://huggingface.co/collections/RAIA-BRASIL/vestagents-6889519bcae066088a40faae",
+      "type": "link"
+    }
+  ],
+  "meta": {
+    "technologies": ["LLM", "Agents", "RAG", "Few-shot", "Web scraping"],
+    "team": [
+      {
+        "name": "Álvaro José Lopes",
+        "role": "Developer",
+        "image": "/team/vestagents/alvaro.png",
+        "bio": "Worked on the implementation of a few-shot prompt structuring agent.",
+        "linkedin": "https://br.linkedin.com/in/alvaro-jose-lopes-604360160"
+      },
+      {
+        "name": "Artur De Vlieger",
+        "role": "Developer",
+        "image": "/team/vestagents/artur.png",
+        "bio": "Worked on the implementation of a few-shot prompt structuring agent.",
+        "linkedin": "https://www.linkedin.com/in/artur-de-vlieger-336829252/"
+      },
+      {
+        "name": "Fabrício Salomon",
+        "role": "Developer",
+        "image": "/team/vestagents/fabricio.png",
+        "bio": "Implemented a search agent and participated in the evaluation phase.",
+        "linkedin": "https://br.linkedin.com/in/fabr%C3%ADcio-salomon"
+      },
+      {
+        "name": "Letícia Marchezi",
+        "role": "Manager",
+        "image": "/team/vestagents/leticia.png",
+        "bio": "Managed the team, developed general-purpose agents and contributed to the evaluation process.",
+        "linkedin": "https://br.linkedin.com/in/letmarchezi"
+      },
+      {
+        "name": "Luís Jorge",
+        "role": "Developer",
+        "image": "/team/vestagents/luis.png",
+        "bio": "Worked on the implementation of a search agent for exam questions.",
+        "linkedin": "https://www.linkedin.com/in/luis-felipe-jorge/"
+      },
+      {
+        "name": "Otávio Coletti",
+        "role": "Developer",
+        "image": "/team/vestagents/otavio.png",
+        "bio": "Implemented a web scraping agent to retrieve support texts.",
+        "linkedin": "https://www.linkedin.com/in/ot%C3%A1viocoletti-012"
+      }
+    ]
+  },
+  "slug": "vestagents",
+  "order": 4,
+  "body": "<div><h2>Project Overview</h2><p>VestAgents is a novel question-generation tool for Brazilian university entrance exams (vestibulares), based on Large Language Models (LLMs). It combines Retrieval-Augmented Generation (RAG), few-shot prompting, and web scraping to generate customized, contextualized questions. The project is supported by edtech PICO.</p><h3>Main Features</h3><ul><li>Automatic generation of university entrance exam questions</li><li>Context retrieval using web support texts</li><li>Querying a specialized past exam question bank</li><li>Multi-agent orchestration with modular task flows</li></ul><h3>Technologies Used</h3><p>The project was developed using:</p><ul><li>Crew.ai</li><li>Serper (for scraping)</li><li>GPT-4o as LLM-as-a-judge</li></ul><h3>Results</h3><p>The agent-based system achieved superior performance over GPT-4o-mini alone, with 62% preference vs. 26%, based on clarity, context, and distractor quality as evaluated by another LLM.</p></div>"
+}

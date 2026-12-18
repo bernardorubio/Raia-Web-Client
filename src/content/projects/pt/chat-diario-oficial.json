@@ -1,0 +1,59 @@
+{
+  "id": "1",
+  "title": "Chat Diário Oficial",
+  "description": "O Chat Diário Oficial é uma solução end-to-end que otimiza a busca em grandes bases textuais, como o Diário Oficial de Belo Horizonte, usando Retrieval Augmented Generation (RAG). Ele auxilia servidores e profissionais na navegação por documentos extensos, proporcionando buscas eficientes e economia de tempo.",
+  "image": "/projects/chat-diario-oficial/chat-diario-oficial.png",
+  "category": "Processamento de Texto",
+  "iconType": "RAG",
+  "date": "2024-02-15",
+  "language": "pt",
+  "technologies": ["NLP", "Engenharia de Dados", "RAG", "LLM"],
+  "github": "https://github.com/gruporaia/Chat-Diario-Oficial",
+  "meta": {
+    "technologies": ["NLP", "Engenharia de Dados", "RAG", "LLM"],
+    "team": [
+      {
+        "name": "Alvaro Jose Lopes",
+        "role": "Desenvolvedor",
+        "image": "/team/chat-diario-oficial/alvaro-jose-lopes.png",
+        "bio": "Contribuiu com a etapa de ingestão dos dados, desde seu design até a implementação.",
+        "linkedin": "https://www.linkedin.com/in/alvaro-jose-lopes/"
+      },
+      {
+        "name": "Bernardo Marques Costa",
+        "role": "Desenvolvedor",
+        "image": "/team/chat-diario-oficial/bernardo-marques-costa.png",
+        "bio": "Atuou no design e implementação da ferramenta, desde ingestão dos dados até criação da aplicação final.",
+        "linkedin": "https://www.linkedin.com/in/bernardo-marques-costa/",
+        "github": "https://github.com/bmarquescost"
+      },
+      {
+        "name": "Cecília Nunes Sedenho",
+        "role": "Desenvolvedora",
+        "image": "/team/cecilia-nunes-sedenho.png",
+        "bio": "Contribuiu com testes de diferentes modelos de linguagem e integração entre a ingestão de dados e a interação com o modelo.",
+        "linkedin": "https://www.linkedin.com/in/cec%C3%ADlia-nunes-sedenho-305059255/",
+        "github": "https://github.com/HeNunes"
+      },
+      {
+        "name": "Laura Fernandes Camargos",
+        "role": "Desenvolvedora",
+        "image": "/team/chat-diario-oficial/laura-fernandes-camargos.png",
+        "bio": "Trabalhou na parte de testes de configurações do RAG e implementando o frontend da aplicação final.",
+        "linkedin": "https://www.linkedin.com/in/laura-fernandes-camargos-a26b89246/",
+        "github": "https://github.com/laurafcamargos"
+      },
+      {
+        "name": "Pedro Augusto Monteiro Delgado",
+        "role": "Gerente",
+        "image": "/team/pedro-augusto-monteiro-delgado.png",
+        "bio": "Gerenciou a equipe e o projeto, além de contribuir para testes da aplicação.",
+        "linkedin": "https://www.linkedin.com/in/pedroamdelgado",
+        "github": "https://github.com/DelgadoPedro"
+      }
+    ]
+  },
+  "slug": "chat-diario-oficial",
+  "order": 6,
+  "body": "<div><h2>Visão Geral do Projeto</h2><p>O Chat Diário Oficial é uma solução end-to-end desenvolvida para otimizar a busca de informações em longas bases de dados textuais, como o Diário Oficial do Município de Belo Horizonte (MG). Utilizando conceitos de Retrieval Augmented Generation (RAG), este projeto visa auxiliar servidores públicos e profissionais que precisam navegar diariamente por extensos documentos, proporcionando uma experiência de busca eficiente e economia de tempo.</p><h3>Principais Características</h3><ul><li>Coleta e processamento dos documentos do Diário Oficial</li><li>Recuperação de informações com base na pergunta do usuário</li><li>Geração de respostas utilizando modelos de linguagem</li><li>Interatividade via chatbot com interface visual</li></ul><h3>Tecnologias Utilizadas</h3><p>O projeto foi desenvolvido utilizando:</p><ul><li>Ferramentas de processamento e armazenamento de textos</li><li>Integração com LLM</li><li>Técnicas de RAG (Retrieval Augmented Generation)</li></ul><h3>Resultados</h3><p>A aplicação foi desenvolvida como uma prova de conceito e ainda requer melhorias para aprimorar sua eficiência e usabilidade. O teste desta ferramenta foi realizado internamente e também com funcionários da Prefeitura de Belo Horizonte, permitindo validar seu funcionamento em um ambiente real.</p></div>"
+}

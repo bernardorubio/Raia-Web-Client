@@ -1,0 +1,74 @@
+{
+  "id": "2",
+  "title": "BEMU",
+  "description": "O projeto coleta questões de vestibulares brasileiros para avaliar IAs multimodais em português, combinando parsing de PDFs, modelos de IA e conversores para LaTeX. O resultado são cinco datasets com mais de 5 mil questões, tornando os benchmarks mais representativos.",
+  "image": "/projects/bemu/bemu.png",
+  "category": "Modelos de IA",
+  "iconType": "Artificial Intelligence",
+  "date": "2024-03-20",
+  "language": "pt",
+  "technologies": ["Machine Learning", "Computer Vision", "NLP", "LaTeX"],
+  "github": "https://github.com/gruporaia/BEMU",
+  "featured": true,
+  "references": [
+    {
+      "title": "Indo além do inglês: ampliando o horizonte de avaliações de IAs multimodais",
+      "url": "https://medium.com/@raia.diretoria/indo-al%C3%A9m-do-ingl%C3%AAs-ampliando-o-horizonte-de-avalia%C3%A7%C3%B5es-de-ias-multimodais-a5249af02f7a",
+      "type": "article"
+    },
+    {
+      "title": "Dataset no HuggingFace",
+      "url": "https://huggingface.co/datasets/CohereLabs/kaleidoscope",
+      "type": "link"
+    },
+    {
+      "title": "Artigo no Arxiv",
+      "url": "https://arxiv.org/pdf/2504.07072",
+      "type": "link"
+    }
+  ],
+  "meta": {
+    "technologies": ["Machine Learning", "Computer Vision", "NLP", "LaTeX"],
+    "team": [
+      {
+        "name": "Luísa Shimabucoro",
+        "role": "Gerente de Projeto",
+        "image": "/team/luisa-shimabucoro.png",
+        "bio": "Pesquisadora em ML com foco em NLP e Visão Computacional.",
+        "linkedin": "https://www.linkedin.com/in/lushimabucoro/",
+        "github": "https://github.com/gruporaia/BEMU/commits?author=luisashimabucoro"
+      },
+      {
+        "name": "Gabriel Merlin",
+        "role": "Desenvolvedor",
+        "image": "/team/gabriel-merlin.png",
+        "bio": "Especialista em Machine Learning e Deep Learning com foco em Séries Temporais.",
+        "linkedin": "https://www.linkedin.com/in/gabrielcmerlin/"
+      },
+      {
+        "name": "André Mitri",
+        "role": "Engenheiro de Dados",
+        "image": "/team/bemu/andre-mitri.png",
+        "bio": "Pesquisador em Séries Temporais e Aprendizado de Representação com experiência em web scraping.",
+        "linkedin": "https://www.linkedin.com/in/andre-de-mitri/"
+      },
+      {
+        "name": "Leticia Marchezi",
+        "role": "Pesquisadora",
+        "image": "/team/leticia-marchezi.png",
+        "bio": "Pesquisadora em PLN com experiência em extração de textos usando modelos multimodais.",
+        "linkedin": "https://www.linkedin.com/in/letmarchezi/"
+      },
+      {
+        "name": "Otávio F. Coletti",
+        "role": "Desenvolvedor",
+        "image": "/team/bemu/otavio-coletti.png",
+        "bio": "Desenvolvedor especializado em parsing de PDFs e extração de dados estruturados.",
+        "linkedin": "https://www.linkedin.com/in/ot%C3%A1viocoletti-012/"
+      }
+    ]
+  },
+  "slug": "bemu",
+  "order": 5,
+  "body": "<div><h2>Visão Geral do Projeto</h2><p>O avanço dos modelos generativos multimodais tem sido notável, mas a diversidade linguística e cultural ainda é um desafio, especialmente para o português. A maioria dos benchmarks usados para avaliar esses modelos é predominantemente em inglês, comprometendo a captura das nuances e particularidades da língua portuguesa.</p><h3>Nossa Abordagem</h3><p>Para enfrentar essa limitação, desenvolvemos o BEMU (Benchmarks Educacionais Multimodais Universitárias), focado na criação de um conjunto de dados multimodal baseado em questões de vestibulares brasileiros (Unesp, Unicamp, USP, ENEM, FAMERP e Santa Casa). Coletamos mais de 5 mil questões cobrindo diversas áreas do conhecimento, preservando o contexto cultural e linguístico original, sem depender de traduções.</p><h3>Componentes do Projeto</h3><ul><li>Coleta de questões de vestibulares brasileiros</li><li>Parsing de PDFs e extração estruturada de conteúdo</li><li>Preservação de textos autênticos (como trechos literários e jornalísticos)</li><li>Inclusão de imagens representativas da cultura brasileira</li></ul><h3>Resultados e Impacto</h3><p>Nosso objetivo é fornecer um benchmark mais preciso e culturalmente relevante para a avaliação de modelos multimodais em português. Esse esforço contribui para o avanço da pesquisa em IA no Brasil e estabelece um precedente para a inclusão de outras línguas não-inglesas na avaliação de modelos de IA.</p><p>O projeto foi realizado como uma colaboração entre várias instituições coordenada pela <a href=\"https://cohere.com/research\" target=\"_blank\">Cohere Labs</a>. Mais detalhes sobre o projeto e sobre o <a href=\"https://huggingface.co/datasets/CohereLabs/kaleidoscope\" target=\"_blank\">dataset</a> multilíngue e multimodal resultante pode ser encontrado em <a href=\"https://arxiv.org/pdf/2504.07072\" target=\"_blank\">Kaleidoscope: In-language Exams for Massively Multilingual Vision Evaluation</a>.</p></div>"
+}

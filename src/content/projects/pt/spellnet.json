@@ -1,0 +1,74 @@
+{
+  "id": "6",
+  "title": "SpellNet",
+  "description": "Aplicação de visão computacional para reconhecimento em tempo real de fingerspelling em Libras e ASL.",
+  "image": "/projects/spellnet/spellnet.png",
+  "category": "Visão Computacional",
+  "iconType": "CNN",
+  "date": "2024-04-05",
+  "language": "pt",
+  "technologies": ["Visão Computacional", "Reconhecimento de sinais", "CNN"],
+  "github": "https://github.com/gruporaia/SpellNet",
+  "references": [
+    {
+      "title": "Apresentação na Conferência RAIA 2025",
+      "url": "https://youtu.be/KgYL-CT5AG8",
+      "type": "link"
+    },
+    {
+      "title": "Dataset e modelos no Hugging Face",
+      "url": "https://huggingface.co/collections/RAIA-BRASIL/spellnet-689240b4bc880f2f7652b206",
+      "type": "link"
+    }
+  ],
+  "meta": {
+    "technologies": ["Visão Computacional", "Reconhecimento de sinais", "CNN"],
+    "team": [
+      {
+        "name": "Cecilia Nunes",
+        "role": "Gerente",
+        "image": "/team/spellnet/cecilia.jpg",
+        "bio": "Gerenciou o time e atuou no pré-processamento de vídeos para criação do dataset.",
+        "linkedin": "https://www.linkedin.com/in/cec%C3%ADlia-nunes-sedenho-305059255/pt"
+      },
+      {
+        "name": "Daniel Dantas",
+        "role": "Desenvolvedor",
+        "image": "/team/spellnet/daniel.jpg",
+        "bio": "Atuou na implementação e ajuste do modelo de reconhecimento.",
+        "linkedin": "https://www.linkedin.com/in/daniel-carvalho-aba61717a/"
+      },
+      {
+        "name": "João Pedro Viguini",
+        "role": "Desenvolvedor",
+        "image": "/team/spellnet/joao-viguini.jpg",
+        "bio": "Atuou na implementação e ajuste do modelo de reconhecimento.",
+        "linkedin": "https://www.linkedin.com/in/joão-pedro-viguini-1829281bb"
+      },
+      {
+        "name": "Gabriel Iamato",
+        "role": "Desenvolvedor",
+        "image": "/team/spellnet/gabriel-iamato.jpg",
+        "bio": "Responsável pelo pré-processamento do dataset.",
+        "linkedin": "https://www.linkedin.com/in/gabriel-campanelli-iamato/"
+      },
+      {
+        "name": "Matheus Vicente",
+        "role": "Desenvolvedor",
+        "image": "/team/spellnet/matheus-vicente.jpg",
+        "bio": "Responsável pelo pré-processamento do dataset.",
+        "linkedin": "https://www.linkedin.com/in/matheushrv"
+      },
+      {
+        "name": "Bernardo Marques",
+        "role": "Desenvolvedor",
+        "image": "/team/spellnet/bernardo.jpg",
+        "bio": "Implementou a interface para reconhecimento em tempo real.",
+        "linkedin": "https://www.linkedin.com/in/bernardo-marques-costa/"
+      }
+    ]
+  },
+  "slug": "spellnet",
+  "order": 1,
+  "body": "<div><h2>Visão Geral do Projeto</h2><p>O SpellNet é uma aplicação de visão computacional voltada para o reconhecimento e validação de fingerspelling em tempo real nas línguas de sinais Libras e ASL. A aplicação permite que usuários realizem gestos de letras com as mãos e recebam feedback automático de um modelo treinado para esse reconhecimento. O projeto é fruto da parceria entre o grupo RAIA e a edtech SignLink.</p><h3>Principais Características</h3><ul><li>Reconhecimento em tempo real de fingerspelling em Libras e ASL</li><li>Interface interativa com validação gráfica dos gestos</li><li>Criação e uso de datasets especializados para sinais manuais</li></ul><h3>Tecnologias Utilizadas</h3><p>O projeto foi desenvolvido utilizando:</p><ul><li>Redes neurais convolucionais (CNN)</li><li>Pré-processamento de imagens</li><li>Streamlit e FastAPI</li></ul><h3>Resultados</h3><p>O modelo final apresentou acurácia de 90% para Libras e 79% para ASL. Foram construídos dois datasets especializados com 3700 e 5000 imagens por classe, respectivamente. A aplicação final permite o reconhecimento em tempo real e validação visual dos sinais feitos pelos usuários.</p></div>"
+}

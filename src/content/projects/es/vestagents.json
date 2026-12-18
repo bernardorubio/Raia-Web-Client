@@ -1,0 +1,51 @@
+{
+  "id": "7",
+  "title": "VestAgents",
+  "description": "Herramienta multiagente para la generación de preguntas de exámenes vestibulares brasileños usando LLMs y RAG.",
+  "image": "/projects/vestagents/vestagents.png",
+  "category": "Agentes de IA",
+  "iconType": "RAG",
+  "date": "2024-03-20",
+  "language": "es",
+  "technologies": ["LLM", "Agentes", "RAG", "Few-shot", "Web scraping"],
+  "references": [
+    {
+      "title": "Presentación en la Conferencia RAIA 2025",
+      "url": "https://youtu.be/xTRNztX_wkU",
+      "type": "link"
+    },
+    {
+      "title": "Repositorio GitHub",
+      "url": "https://github.com/gruporaia/vestagents",
+      "type": "link"
+    },
+    {
+      "title": "Dataset de preguntas",
+      "url": "https://huggingface.co/collections/RAIA-BRASIL/vestagents-6889519bcae066088a40faae",
+      "type": "link"
+    }
+  ],
+  "meta": {
+    "technologies": ["LLM", "Agentes", "RAG", "Few-shot", "Web scraping"],
+    "team": [
+      {
+        "linkedin": "https://br.linkedin.com/in/alvaro-jose-lopes-604360160"
+      },
+      {
+        "linkedin": "https://www.linkedin.com/in/artur-de-vlieger-336829252/"
+      },
+      {
+        "linkedin": "https://br.linkedin.com/in/fabr%C3%ADcio-salomon"
+      },
+      {
+        "linkedin": "https://br.linkedin.com/in/letmarchezi"
+      },
+      {
+        "linkedin": "https://www.linkedin.com/in/luis-felipe-jorge/"
+      }
+    ]
+  },
+  "slug": "vestagents",
+  "order": 4,
+  "body": "<div><h2>Resumen del Proyecto</h2><p>VestAgents es una herramienta innovadora para la generación de preguntas inéditas para exámenes vestibulares brasileños, basada en Modelos de Lenguaje a Gran Escala (LLMs). Utiliza estrategias como Generación Aumentada por Recuperación (RAG), few-shot prompting y scraping web para crear preguntas contextualizadas. El proyecto cuenta con el apoyo de la empresa de tecnología educativa PICO.</p><h3>Características Principales</h3><ul><li>Generación automática de preguntas de exámenes vestibulares</li><li>Contextualización mediante textos de apoyo de la web</li><li>Consulta a un banco de preguntas especializadas de años anteriores</li><li>Orquestación de múltiples agentes con flujos personalizados</li></ul><h3>Tecnologías Utilizadas</h3><p>El proyecto fue desarrollado utilizando:</p><ul><li>Crew.ai</li><li>Serper (para scraping)</li><li>GPT-4o como juez evaluador</li></ul><h3>Resultados</h3><p>El sistema de agentes superó en rendimiento a la generación directa con GPT-4o-mini, con una preferencia del 62% frente al 26%, según evaluación de claridad, contexto y calidad de distractores realizada por otro LLM.</p></div>"
+}

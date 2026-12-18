@@ -1,0 +1,49 @@
+{
+  "id": "3",
+  "title": "EcoVision",
+  "description": "O EcoVision aplica visão computacional para segurança na triagem de resíduos, identificando objetos perigosos em tempo real.",
+  "image": "/projects/ecovision/ecovision.png",
+  "category": "Visão Computacional",
+  "iconType": "Computer Vision",
+  "date": "2025-05-19",
+  "language": "pt",
+  "technologies": ["YOLO v11", "Computer Vision"],
+  "featured": false,
+  "github": "https://github.com/gruporaia/EcoVision",
+  "meta": {
+    "technologies": ["YOLO v11", "Computer Vision"],
+    "team": [
+      {
+        "name": "Artur De Vlieger Lima",
+        "role": "Desenvolvedor",
+        "image": "/team/ecovision/artur-de-vlieger-lima.png",
+        "bio": "Desenvolvedor especializado em técnicas de visão computacional e detecção de objetos em tempo real.",
+        "github": "https://github.com/Deflyer"
+      },
+      {
+        "name": "Lucas de Souza Brandão",
+        "role": "Cientista de Dados",
+        "image": "/team/lucas-de-souza-brandao.png",
+        "bio": "Especialista em modelos de visão computacional para reconhecimento de objetos.",
+        "github": "https://github.com/sb-lucas"
+      },
+      {
+        "name": "Gustavo Sampaio",
+        "role": "Gerente de Projeto",
+        "image": "/team/ecovision/gustavo-sampaio.png",
+        "bio": "Coordenador de projetos com experiência em visão computacional para impacto social.",
+        "github": "https://github.com/GusSampaio"
+      },
+      {
+        "name": "Pedro L. Figueiredo",
+        "role": "Engenheiro de IA",
+        "image": "/team/ecovision/pedro-figueiredo.png",
+        "bio": "Engenheiro especializado em implementação de modelos YOLO para detecção de objetos.",
+        "github": "https://github.com/PedroLFigueiredo"
+      }
+    ]
+  },
+  "slug": "ecovision",
+  "order": 7,
+  "body": "<div><h2>Visão Geral do Projeto</h2><p>O EcoVision é um projeto que busca aplicar técnicas de visão computacional para aumentar a segurança no processo de triagem de resíduos. Utilizando um modelo da família YOLO v11, a solução é capaz de identificar em tempo real objetos potencialmente perigosos que aparecem nas esteiras de coleta seletiva — como materiais perfurantes, inflamáveis ou eletrônicos indevidamente descartados.</p><h3>Fase Atual</h3><p>Atualmente, o projeto está em fase de implantação e testes de infraestrutura na Cooperativa Acácia (Araraquara, SP).</p></div>"
+}

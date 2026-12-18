@@ -1,0 +1,49 @@
+{
+  "id": "3",
+  "title": "EcoVision",
+  "description": "EcoVision applies computer vision for safety in waste sorting, identifying dangerous objects in real-time.",
+  "image": "/projects/ecovision/ecovision.png",
+  "category": "Computer Vision",
+  "iconType": "Computer Vision",
+  "date": "2025-05-19",
+  "language": "en",
+  "technologies": ["YOLO v11", "Computer Vision"],
+  "featured": false,
+  "github": "https://github.com/gruporaia/EcoVision",
+  "meta": {
+    "technologies": ["YOLO v11", "Computer Vision"],
+    "team": [
+      {
+        "name": "Artur De Vlieger Lima",
+        "role": "Developer",
+        "image": "/team/ecovision/artur-de-vlieger-lima.png",
+        "bio": "Developer specialized in computer vision techniques and real-time object detection.",
+        "github": "https://github.com/Deflyer"
+      },
+      {
+        "name": "Lucas de Souza Brandão",
+        "role": "Data Scientist",
+        "image": "/team/lucas-de-souza-brandao.png",
+        "bio": "Specialist in computer vision models for object recognition.",
+        "github": "https://github.com/sb-lucas"
+      },
+      {
+        "name": "Gustavo Sampaio",
+        "role": "Project Manager",
+        "image": "/team/ecovision/gustavo-sampaio.png",
+        "bio": "Project coordinator with experience in computer vision for social impact.",
+        "github": "https://github.com/GusSampaio"
+      },
+      {
+        "name": "Pedro L. Figueiredo",
+        "role": "AI Engineer",
+        "image": "/team/ecovision/pedro-figueiredo.png",
+        "bio": "Engineer specialized in implementing YOLO models for object detection.",
+        "github": "https://github.com/PedroLFigueiredo"
+      }
+    ]
+  },
+  "slug": "ecovision",
+  "order": 7,
+  "body": "<div><h2>Project Overview</h2><p>EcoVision is a project that applies computer vision techniques to enhance safety in the waste sorting process. Using a YOLO v11 model, the solution can identify potentially dangerous objects in real-time that appear on recycling conveyor belts — such as sharp materials, flammable items, or improperly discarded electronics.</p><h3>Current Phase</h3><p>The project is currently in the implementation and infrastructure testing phase at Acácia Cooperative (Araraquara, SP).</p></div>"
+}

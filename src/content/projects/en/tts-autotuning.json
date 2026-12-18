@@ -1,0 +1,62 @@
+{
+  "id": "4",
+  "title": "TTS-AutoTuning",
+  "description": "This project involves creating an application for automating the fine-tuning process of text-to-speech models from Portuguese audio.",
+  "image": "/projects/tts-autotuning/tts-autotuning.png",
+  "category": "Text-to-speech",
+  "iconType": "RAG",
+  "date": "2025-06-14",
+  "language": "en",
+  "technologies": ["Text-to-speech", "Audio Processing"],
+  "github": "http://github.com/gruporaia/TTS-AutoTuning",
+  "references": [
+    {
+      "title": "RAIA Conference 2025 Presentation",
+      "url": "https://youtu.be/A6KlBExCb_4",
+      "type": "link"
+    }
+  ],
+  "meta": {
+    "technologies": ["Automation", "Audio Processing", "Fine-tuning"],
+    "team": [
+      {
+        "name": "Antonio Micheli",
+        "role": "Developer",
+        "image": "/team/tts/antonio.png",
+        "bio": "Worked on automatic evaluation of generated audios and implementation of the final application.",
+        "linkedin": "https://www.linkedin.com/in/ant%C3%B4nio-carlos-micheli-b10bb4289"
+      },
+      {
+        "name": "Arthur Ramos",
+        "role": "Developer",
+        "image": "/team/tts/arthur.png",
+        "bio": "Worked on automating the Orpheus model fine-tuning.",
+        "linkedin": "https://www.linkedin.com/in/arthur-ramos-9b81b9201/"
+      },
+      {
+        "name": "Caio Petroncini",
+        "role": "Developer",
+        "image": "/team/tts/caio.png",
+        "bio": "Worked on automating the XTTS model fine-tuning.",
+        "linkedin": "https://www.linkedin.com/in/caio-petroncini-7105941aa/"
+      },
+      {
+        "name": "Lucas De Souza",
+        "role": "Manager",
+        "image": "/team/tts/lucas.png",
+        "bio": "Managed the team, worked on preprocessing raw audio and implementing the final application.",
+        "linkedin": "https://www.linkedin.com/in/lucas-de-souza-brand%C3%A3o-590b1228b"
+      },
+      {
+        "name": "Pedro Soares",
+        "role": "Developer",
+        "image": "/team/tts/pedro.png",
+        "bio": "Worked on preprocessing raw audio.",
+        "linkedin": "https://www.linkedin.com/in/pedro-soares-b3625b238/"
+      }
+    ]
+  },
+  "slug": "tts-autotuning",
+  "order": 2,
+  "body": "<div><h2>Project Overview</h2><p>Currently, artificial intelligence models allow for voice cloning of any person using a short reference audio. However, some characteristics may not be well reproduced, such as accents, specific vocabulary pronunciation, timbre, voice effects, etc.</p><p>To address this issue, fine-tuning can be performed on these models, allowing them to learn from more examples. However, this process is very labor-intensive and involves several subtasks. With that in mind, this project aims to simplify the process by developing an automation framework for fine-tuning text-to-speech models.</p><h3>Main Features</h3><ul><li>Dataset generator from raw Portuguese audio</li><li>Text normalizer for the Portuguese language</li><li>Evaluation of model outputs using speech quality and naturalness metrics</li><li>Fine-tuning example with the XTTS-v2 model in Portuguese</li><li>Fine-tuning example with the Orpheus-TTS model in English</li><li>Interactive interface for managing the project components</li></ul><h3>Technologies Used</h3><p>The project was developed using:</p><ul><li>Text-to-speech models (XTTS-v2 and Orpheus)</li><li>Audio processing techniques using Python</li><li>Audio synthesis evaluation metrics (SECS, UMOR and CER)</li></ul><h3>Results</h3><p>As a result, an application with an automatic fine-tuning framework for text-to-speech models from Portuguese audio was produced. Also, the TTS-Utils library was created with reusable modules for other text-to-speech contexts.</p></div>"
+}

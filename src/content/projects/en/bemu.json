@@ -1,0 +1,74 @@
+{
+  "id": "2",
+  "title": "BEMU",
+  "description": "The project collects questions from Brazilian university entrance exams to evaluate multimodal AIs in Portuguese, combining PDF parsing, AI models, and LaTeX converters. The result is five datasets with over 5,000 questions, making benchmarks more representative.",
+  "image": "/projects/bemu/bemu.png",
+  "category": "AI Models",
+  "iconType": "Artificial Intelligence",
+  "date": "2024-03-20",
+  "language": "en",
+  "technologies": ["Machine Learning", "Computer Vision", "NLP", "LaTeX"],
+  "github": "https://github.com/gruporaia/BEMU",
+  "featured": true,
+  "references": [
+    {
+      "title": "Going beyond English: expanding the horizon of multimodal AI evaluations",
+      "url": "https://medium.com/@raia.diretoria/indo-al%C3%A9m-do-ingl%C3%AAs-ampliando-o-horizonte-de-avalia%C3%A7%C3%B5es-de-ias-multimodais-a5249af02f7a",
+      "type": "article"
+    },
+    {
+      "title": "Dataset on HuggingFace",
+      "url": "https://huggingface.co/datasets/CohereLabs/kaleidoscope",
+      "type": "link"
+    },
+    {
+      "title": "Paper on Arxiv",
+      "url": "https://arxiv.org/pdf/2504.07072",
+      "type": "link"
+    }
+  ],
+  "meta": {
+    "technologies": ["Machine Learning", "Computer Vision", "NLP", "LaTeX"],
+    "team": [
+      {
+        "name": "Luísa Shimabucoro",
+        "role": "Project Manager",
+        "image": "/team/luisa-shimabucoro.png",
+        "bio": "ML researcher focused on NLP and Computer Vision.",
+        "linkedin": "https://www.linkedin.com/in/lushimabucoro/",
+        "github": "https://github.com/gruporaia/BEMU/commits?author=luisashimabucoro"
+      },
+      {
+        "name": "Gabriel Merlin",
+        "role": "Developer",
+        "image": "/team/gabriel-merlin.png",
+        "bio": "Machine Learning and Deep Learning specialist focused on Time Series.",
+        "linkedin": "https://www.linkedin.com/in/gabrielcmerlin/"
+      },
+      {
+        "name": "André Mitri",
+        "role": "Data Engineer",
+        "image": "/team/bemu/andre-mitri.png",
+        "bio": "Researcher in Time Series and Representation Learning with web scraping experience.",
+        "linkedin": "https://www.linkedin.com/in/andre-de-mitri/"
+      },
+      {
+        "name": "Leticia Marchezi",
+        "role": "Researcher",
+        "image": "/team/leticia-marchezi.png",
+        "bio": "NLP researcher with experience in text extraction using multimodal models.",
+        "linkedin": "https://www.linkedin.com/in/letmarchezi/"
+      },
+      {
+        "name": "Otávio F. Coletti",
+        "role": "Developer",
+        "image": "/team/bemu/otavio-coletti.png",
+        "bio": "Developer specialized in PDF parsing and structured data extraction.",
+        "linkedin": "https://www.linkedin.com/in/ot%C3%A1viocoletti-012/"
+      }
+    ]
+  },
+  "slug": "bemu",
+  "order": 5,
+  "body": "<div><h2>Project Overview</h2><p>The advancement of generative multimodal models has been remarkable, but linguistic and cultural diversity remains a challenge, especially for Portuguese. Most benchmarks used to evaluate these models are predominantly in English, compromising the capture of nuances and particularities of the Portuguese language.</p><h3>Our Approach</h3><p>To address this limitation, we developed BEMU (Educational Multimodal University Benchmarks), focused on creating a multimodal dataset based on Brazilian university entrance exams (Unesp, Unicamp, USP, ENEM, FAMERP, and Santa Casa). We collected over 5,000 questions covering various knowledge areas, preserving the original cultural and linguistic context, without relying on translations.</p><h3>Project Components</h3><ul><li>Collection of questions from Brazilian university entrance exams</li><li>PDF parsing and structured content extraction</li><li>Preservation of authentic texts (such as literary and journalistic excerpts)</li><li>Inclusion of images representative of Brazilian culture</li></ul><h3>Results and Impact</h3><p>Our goal is to provide a more accurate and culturally relevant benchmark for evaluating multimodal models in Portuguese. This effort contributes to the advancement of AI research in Brazil and establishes a precedent for including other non-English languages in AI model evaluation.</p><p>The project was carried out as a collaboration between several institutions coordinated by <a href=\"https://cohere.com/research\" target=\"_blank\">Cohere Labs</a>. More details about the project and the resulting multilingual and multimodal <a href=\"https://huggingface.co/datasets/CohereLabs/kaleidoscope\" target=\"_blank\">dataset</a> can be found in <a href=\"https://arxiv.org/pdf/2504.07072\" target=\"_blank\">Kaleidoscope: In-language Exams for Massively Multilingual Vision Evaluation</a>.</p></div>"
+}

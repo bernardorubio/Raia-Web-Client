@@ -1,0 +1,75 @@
+{
+  "id": "5",
+  "title": "BoneCheck",
+  "description": "Sistema de IA para diagnóstico temprano de osteoporosis basado en radiografías panorámicas.",
+  "image": "/projects/bone-check/bone-check.png",
+  "category": "Visión Computacional",
+  "iconType": "VLM",
+  "date": "2024-02-15",
+  "language": "es",
+  "technologies": ["Visión Computacional", "Clasificación", "VLM"],
+  "github": "https://github.com/gruporaia/bonecheck",
+  "references": [
+    {
+      "title": "Presentación en la Conferencia RAIA 2025",
+      "url": "https://youtu.be/N-Us4VGM5e0",
+      "type": "link"
+    }
+  ],
+  "meta": {
+    "technologies": ["Visión Computacional", "Clasificación", "VLM"],
+    "team": [
+      {
+        "linkedin": "https://www.linkedin.com/in/gabrielcmerlin"
+      },
+      {
+        "linkedin": "https://www.linkedin.com/in/ademir-guimaraes/"
+      },
+      {
+        "linkedin": "https://www.linkedin.com/in/andre-de-mitri/"
+      },
+      {
+        "linkedin": "https://www.linkedin.com/in/matheus-giraldi-alvarenga-b2b856217/"
+      },
+      {
+        "linkedin": "https://www.linkedin.com/in/matheus-lenzi-dos-santos/"
+      },
+      {
+        "linkedin": "https://www.linkedin.com/in/yasmin-victoria-oliveira/"
+      },
+      {
+        "linkedin": "https://www.linkedin.com/in/luysagoncalves/"
+      },
+      {
+        "linkedin": "https://www.linkedin.com/in/matheushrv/"
+      },
+      {
+        "linkedin": "https://www.linkedin.com/in/artur-de-vlieger-336829252/"
+      },
+      {
+        "linkedin": "https://www.linkedin.com/in/caio-petroncini-7105941aa/"
+      },
+      {
+        "linkedin": "https://www.linkedin.com/in/ant%C3%B4nio-carlos-micheli-b10bb4289/"
+      },
+      {
+        "linkedin": "https://www.linkedin.com/in/luysagoncalves/"
+      },
+      {
+        "linkedin": "https://www.linkedin.com/in/matheushrv/"
+      },
+      {
+        "linkedin": "https://www.linkedin.com/in/artur-de-vlieger-336829252/"
+      },
+      {
+        "linkedin": "https://www.linkedin.com/in/caio-petroncini-7105941aa/"
+      },
+      {
+        "linkedin": "https://www.linkedin.com/in/ant%C3%B4nio-carlos-micheli-b10bb4289/"
+      }
+    ]
+  },
+  "slug": "bonecheck",
+  "order": 3,
+  "body": "<div><h2>Resumen del Proyecto</h2><p>BoneCheck es un sistema de inteligencia artificial orientado a la detección temprana de la osteoporosis mediante el análisis automático de radiografías panorámicas. A través de redes neuronales y técnicas de clasificación de imágenes, el proyecto ofrece una alternativa accesible y no invasiva al examen de densitometría ósea tradicional. El proyecto fue desarrollado en colaboración con la Facultad de Odontología de la USP Ribeirão Preto.</p><h3>Características Principales</h3><ul><li>Clasificación de radiografías panorámicas en osteoporose, osteopenia o normal</li><li>Uso de ensemble de modelos para mayor precisión</li><li>Uso exploratorio de VLMs en imágenes médicas</li></ul><h3>Tecnologías Utilizadas</h3><p>El proyecto fue desarrollado utilizando:</p><ul><li>Redes convolucionales (ConvNeXT, EfficientNet, DeiT, Swin)</li><li>XGBoost para ensamblado</li><li>Gemini 2.5 Pro y GPT-4o en pruebas con LLMs</li></ul><h3>Resultados</h3><p>El modelo ensemble fue el más eficaz al clasificar las tres categorías. ConvNeXT y DeiT también presentaron buenos resultados. Swin tuvo un rendimiento intermedio y EfficientNet mostró desequilibrio entre clases. Los modelos de lenguaje tuvieron un desempeño inferior.</p></div>"
+}

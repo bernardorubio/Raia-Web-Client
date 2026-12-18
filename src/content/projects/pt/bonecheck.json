@@ -1,0 +1,104 @@
+{
+  "id": "5",
+  "title": "BoneCheck",
+  "description": "Sistema de IA para diagnóstico precoce de osteoporose com base em radiografias panorâmicas.",
+  "image": "/projects/bone-check/bone-check.png",
+  "category": "Visão Computacional",
+  "iconType": "VLM",
+  "date": "2024-02-15",
+  "language": "pt",
+  "technologies": ["Visão Computacional", "Classificação", "VLM"],
+  "github": "https://github.com/gruporaia/bonecheck",
+  "references": [
+    {
+      "title": "Apresentação na Conferência RAIA 2025",
+      "url": "https://youtu.be/N-Us4VGM5e0",
+      "type": "link"
+    }
+  ],
+  "meta": {
+    "technologies": ["Visão Computacional", "Classificação", "VLM"],
+    "team": [
+      {
+        "name": "Gabriel Merlin",
+        "role": "Gerente",
+        "image": "/team/bonecheck/gabriel.png",
+        "bio": "Gerenciou o time e atuou na etapa de treinamento do ensemble.",
+        "linkedin": "https://www.linkedin.com/in/gabrielcmerlin"
+      },
+      {
+        "name": "Ademir Guimarães",
+        "role": "Desenvolvedor",
+        "image": "/team/bonecheck/ademir.png",
+        "bio": "Atuou na etapa de treinamento dos modelos base e do ensemble.",
+        "linkedin": "https://www.linkedin.com/in/ademir-guimaraes/"
+      },
+      {
+        "name": "Andre De Mitri",
+        "role": "Desenvolvedor",
+        "image": "/team/bonecheck/andre.png",
+        "bio": "Atuou no pré-processamento do dataset e no treinamento dos modelos.",
+        "linkedin": "https://www.linkedin.com/in/andre-de-mitri/"
+      },
+      {
+        "name": "Matheus Giraldi",
+        "role": "Desenvolvedor",
+        "image": "/team/bonecheck/matheus-giraldi.png",
+        "bio": "Atuou na etapa de treinamento dos modelos base.",
+        "linkedin": "https://www.linkedin.com/in/matheus-giraldi-alvarenga-b2b856217/"
+      },
+      {
+        "name": "Matheus Lenzi",
+        "role": "Desenvolvedor",
+        "image": "/team/bonecheck/matheus-lenzi.png",
+        "bio": "Atuou na etapa de treinamento dos modelos base.",
+        "linkedin": "https://www.linkedin.com/in/matheus-lenzi-dos-santos/"
+      },
+      {
+        "name": "Yasmin Oliveira",
+        "role": "Desenvolvedora",
+        "image": "/team/bonecheck/yasmin.png",
+        "bio": "Atuou no pré-processamento do dataset e no uso de LLMs.",
+        "linkedin": "https://www.linkedin.com/in/yasmin-victoria-oliveira/"
+      },
+      {
+        "name": "Luysa Gonçalves",
+        "role": "Desenvolvedor",
+        "image": "/team/bonecheck/luysagoncalves.jpg",
+        "bio": "Atuou na etapa de treinamento dos modelos base.",
+        "linkedin": "https://www.linkedin.com/in/luysagoncalves/"
+      },
+      {
+        "name": "Matheus Vicente",
+        "role": "Desenvolvedor",
+        "image": "/team/bonecheck/matheusvicente.jpg",
+        "bio": "Atuou na etapa de treinamento dos modelos base.",
+        "linkedin": "https://www.linkedin.com/in/matheus-ubru/"
+      },
+      {
+        "name": "Artur Vlieger",
+        "role": "Desenvolvedor",
+        "image": "/team/bonecheck/arturvlieger.jpeg",
+        "bio": "Atuou na etapa de treinamento dos modelos base.",
+        "linkedin": "https://www.linkedin.com/in/artur-de-vlieger-336829252/"
+      },
+      {
+        "name": "Caio Petroncini",
+        "role": "Desenvolvedor",
+        "image": "/team/bonecheck/caiopetroncini.jpeg",
+        "bio": "Atuou na etapa de treinamento dos modelos base.",
+        "linkedin": "https://www.linkedin.com/in/caio-petroncini-7105941aa/"
+      },
+      {
+        "name": "Antônio Carlos Micheli",
+        "role": "Desenvolvedor",
+        "image": "/team/bonecheck/antoniocarlos.jpeg",
+        "bio": "Atuou na etapa de treinamento dos modelos base.",
+        "linkedin": "https://www.linkedin.com/in/ant%C3%B4nio-carlos-micheli-b10bb4289/"
+      }
+    ]
+  },
+  "slug": "bonecheck",
+  "order": 3,
+  "body": "<div><h2>Visão Geral do Projeto</h2><p>O BoneCheck é um sistema de inteligência artificial voltado para a detecção precoce de osteoporose por meio da análise automática de radiografias panorâmicas. Utilizando redes neurais e técnicas de classificação de imagens, o projeto busca oferecer uma solução acessível e não invasiva para auxiliar profissionais da saúde na triagem de pacientes com risco da doença. O projeto foi desenvolvido em parceria com a Faculdade de Odontologia da USP Ribeirão Preto.</p><h3>Principais Características</h3><ul><li>Classificação de radiografias panorâmicas em osteoporose, osteopenia ou normal</li><li>Uso de ensemble de modelos para maior precisão</li><li>Aplicação exploratória de VLMs para imagens médicas</li></ul><h3>Tecnologias Utilizadas</h3><p>O projeto foi desenvolvido utilizando:</p><ul><li>Redes convolucionais (ConvNeXT, EfficientNet, DeiT, Swin)</li><li>XGBoost para ensemble</li><li>Gemini 2.5 Pro e GPT-4o para experimentos com LLMs</li></ul><h3>Resultados</h3><p>O modelo Ensemble foi o mais eficaz na classificação entre as três categorias. ConvNeXT e DeiT também mostraram bom desempenho. Swin teve resultado intermediário e EfficientNet apresentou desequilíbrio entre classes. Modelos de linguagem tiveram desempenho inferior aos modelos visuais.</p></div>"
+}

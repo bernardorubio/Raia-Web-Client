@@ -1,16 +1,5 @@
 import { http, HttpResponse } from 'msw';
 
-import bemuContent from './projects/content/bemu.json';
-import bonecheckContent from './projects/content/bonecheck.json';
-import chatDiarioContent from './projects/content/chat-diario-oficial.json';
-import ecoVisionContent from './projects/content/ecovision.json';
-import spellnetContent from './projects/content/spellnet.json';
-import ttsAutotuningContent from './projects/content/tts-autotuning.json';
-import vestagentsContent from './projects/content/vestagents.json';
-import projectsEn from './projects/projects-en.json';
-import projectsEs from './projects/projects-es.json';
-import projectsPt from './projects/projects-pt.json';
-
 export interface ProjectReference {
   title: string;
   url: string;
@@ -52,37 +41,40 @@ export interface MockProject {
     [key: string]: unknown;
   };
   iconType?: string;
+  slug?: string;
+  order?: number;
 }
 
 import { PROJECT_CATEGORY_ICONS_STRINGS as PROJECT_CATEGORY_ICONS } from '../utils/iconMappings';
 export { PROJECT_CATEGORY_ICONS };
 
-const contentMap: Record<string, Record<string, string>> = {
-  '1': chatDiarioContent,
-  '2': bemuContent,
-  '3': ecoVisionContent,
-  '4': ttsAutotuningContent,
-  '5': bonecheckContent,
-  '6': spellnetContent,
-  '7': vestagentsContent,
-};
+/**
+ * Project content lives in src/content/projects/<lang>/<slug>.json,
+ * one file per project per language. Each file already includes the
+ * long-form HTML in "body"; "order" defines the position in the list.
+ */
+const projectFiles = import.meta.glob<MockProject>(
+  '../content/projects/*/*.json',
+  { eager: true, import: 'default' }
+);
 
-function addContentToProjects(projects: MockProject[]): MockProject[] {
-  return projects.map((project) => ({
-    ...project,
-    body: contentMap[project.id]?.[project.language || 'pt'] || '',
-  }));
+function loadProjects(lang: string): MockProject[] {
+  return Object.entries(projectFiles)
+    .filter(([path]) => {
+      const segments = path.split('/');
+      return segments[segments.length - 2] === lang;
+    })
+    .map(([, project]) => project)
+    .sort(
+      (a, b) =>
+        (a.order ?? Number.MAX_SAFE_INTEGER) -
+          (b.order ?? Number.MAX_SAFE_INTEGER) || a.id.localeCompare(b.id)
+    );
 }
 
-export const mockProjectsPt: MockProject[] = addContentToProjects(
-  projectsPt as MockProject[]
-);
-export const mockProjectsEn: MockProject[] = addContentToProjects(
-  projectsEn as MockProject[]
-);
-export const mockProjectsEs: MockProject[] = addContentToProjects(
-  projectsEs as MockProject[]
-);
+export const mockProjectsPt: MockProject[] = loadProjects('pt');
+export const mockProjectsEn: MockProject[] = loadProjects('en');
+export const mockProjectsEs: MockProject[] = loadProjects('es');
 
 export const mockProjects: MockProject[] = [
   ...mockProjectsPt,

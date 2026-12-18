@@ -19,40 +19,44 @@ export function titleToSlug(title: string): string {
 }
 
 /**
- * Gets a project slug based on the known project titles
- * This is a mapping of known projects to ensure consistent slugs
+ * Project ids and slugs, read from src/content/projects/<lang>/<slug>.json.
+ * Only the "id" and "slug" fields are imported (not the whole project).
+ * The "?project-index" query makes Vite treat these as separate modules
+ * from the ones mockProjects.ts loads, so the full project data (body,
+ * meta, etc.) does not end up in the main bundle.
  */
-export function getProjectSlug(id: string, title: string): string {
-  // Mapping of known project IDs to their expected slugs
-  const knownSlugs: Record<string, string> = {
-    '1': 'chat-diario-oficial',
-    '2': 'bemu',
-    '3': 'ecovision',
-    '4': 'tts-autotuning',
-    '5': 'bonecheck',
-    '6': 'spellnet',
-    '7': 'vestagents',
-  };
+const projectIdFiles = import.meta.glob<string>(
+  '../content/projects/*/*.json',
+  { eager: true, import: 'id', query: '?project-index' }
+);
+const projectSlugFiles = import.meta.glob<string>(
+  '../content/projects/*/*.json',
+  { eager: true, import: 'slug', query: '?project-index' }
+);
 
-  // Use known slug if available, otherwise generate from title
-  return knownSlugs[id] || titleToSlug(title);
+const projectSlugById: Record<string, string> = {};
+const projectIdBySlug: Record<string, string> = {};
+for (const [path, id] of Object.entries(projectIdFiles)) {
+  const slug = projectSlugFiles[path];
+  if (id && slug) {
+    projectSlugById[id] ??= slug;
+    projectIdBySlug[slug] ??= id;
+  }
 }
 
 /**
- * Creates a reverse mapping from slug to project ID
+ * Gets a project slug from the project content files.
+ * Falls back to a slug generated from the title for unknown ids.
+ */
+export function getProjectSlug(id: string, title: string): string {
+  return projectSlugById[id] || titleToSlug(title);
+}
+
+/**
+ * Gets a project id from its slug, or null if no project uses that slug
  */
 export function getProjectIdFromSlug(slug: string): string | null {
-  const slugToId: Record<string, string> = {
-    'chat-diario-oficial': '1',
-    bemu: '2',
-    ecovision: '3',
-    'tts-autotuning': '4',
-    bonecheck: '5',
-    spellnet: '6',
-    vestagents: '7',
-  };
-
-  return slugToId[slug] || null;
+  return projectIdBySlug[slug] || null;
 }
 
 /**

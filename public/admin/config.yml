@@ -1,0 +1,242 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
+
+# Sveltia CMS configuration for the content panel at /admin.
+# Docs: https://sveltiacms.app/docs
+
+backend:
+  name: github
+  repo: bernardorubio/Raia-Web-Client
+  branch: feature/painel-conteudo
+
+# Default media location. Each collection below sets its own folders.
+media_folder: /public/uploads
+public_folder: /uploads
+
+media_libraries:
+  default:
+    config:
+      max_file_size: 512000 # bytes (~500 KB)
+
+output:
+  # Do not write empty optional fields (e.g. "github": "") to the JSON files,
+  # so saving an entry does not add keys that the current files do not have.
+  omit_empty_optional_fields: true
+  json:
+    indent_style: space
+    indent_size: 2
+
+i18n:
+  structure: multiple_folders
+  locales: [pt, en, es]
+  default_locale: pt
+
+collections:
+  - name: projects
+    label: Projetos
+    label_singular: Projeto
+    folder: /src/content/projects
+    format: json
+    extension: json
+    create: true
+    i18n: true
+    # The file name is the "slug" field: src/content/projects/<locale>/<slug>.json.
+    # The slug cannot be changed after creation, because the site also reads
+    # the "slug" field and both must stay the same.
+    slug:
+      template: "{{fields.slug}}"
+      editable: false
+    summary: "{{order}}. {{title}}"
+    sortable_fields: [order, title, date]
+    media_folder: /public/projects/{{filename}}
+    public_folder: /projects/{{filename}}
+    # Field order matches the key order of the existing JSON files.
+    fields:
+      - name: id
+        label: ID
+        widget: string
+        i18n: duplicate
+        unique: true
+        pattern: ["^[0-9]+$", "Use only digits, e.g. 8"]
+        hint: Unique number for the project. For a new project, use the next number after the highest existing ID.
+      - name: title
+        label: Title
+        widget: string
+        i18n: true
+      - name: description
+        label: Description
+        widget: text
+        i18n: true
+        hint: Short summary shown on the project list.
+      - name: image
+        label: Image
+        widget: image
+        i18n: duplicate
+        required: false
+      - name: category
+        label: Category
+        widget: string
+        i18n: true
+        required: false
+        hint: Category name in this language, e.g. "Modelos de IA" / "AI Models" / "Modelos de IA".
+      - name: iconType
+        label: Icon type
+        widget: select
+        i18n: duplicate
+        required: false
+        hint: Chooses the category icon. Keys from PROJECT_CATEGORY_ICONS_STRINGS in src/utils/iconMappings.tsx. CNN and VLM are used by existing projects but have no icon mapping yet.
+        options:
+          - Artificial Intelligence
+          - AI Models
+          - Computer Vision
+          - Natural Language Processing
+          - Text-to-speech
+          - Text-to-Speech
+          - Data Science
+          - AI Agents
+          - Inteligência Artificial
+          - Modelos de IA
+          - Visão Computacional
+          - Processamento de Texto
+          - Processamento de Linguagem Natural
+          - Análise de Dados
+          - Agentes de IA
+          - Inteligencia Artificial
+          - Modelos de Inteligencia Artificial
+          - Visión Computacional
+          - Procesamiento de Texto
+          - Procesamiento de Lenguaje Natural
+          - Texto a voz
+          - Analytics
+          - NLP
+          - RAG
+          - Machine Learning
+          - CNN
+          - VLM
+      - name: date
+        label: Date
+        widget: datetime
+        type: date
+        picker_utc: true
+        i18n: duplicate
+        required: false
+      # Must match the locale folder. Filled in automatically, not editable.
+      - name: language
+        label: Language
+        widget: hidden
+        i18n: true
+        default: "{{locale}}"
+      # Translated per language in the existing files, so not duplicated.
+      - name: technologies
+        label: Technologies
+        widget: list
+        i18n: true
+        required: false
+      - name: github
+        label: GitHub URL
+        widget: string
+        i18n: duplicate
+        required: false
+      - name: featured
+        label: Featured
+        widget: boolean
+        i18n: duplicate
+        required: false
+      # Each language has its own list (titles are translated and some URLs
+      # differ between languages in the existing files).
+      - name: references
+        label: References
+        label_singular: Reference
+        widget: list
+        i18n: true
+        required: false
+        summary: "{{title}}"
+        fields:
+          - { name: title, label: Title, widget: string, i18n: true }
+          - { name: url, label: URL, widget: string, i18n: true }
+          - name: type
+            label: Type
+            widget: select
+            i18n: true
+            options: [article, link]
+      - name: meta
+        label: Meta
+        widget: object
+        i18n: true
+        required: false
+        fields:
+          - name: technologies
+            label: Technologies
+            widget: list
+            i18n: true
+            required: false
+          # Each language has its own team list: the existing files have
+          # different members and fields per language (e.g. es has only links).
+          - name: team
+            label: Team
+            label_singular: Member
+            widget: list
+            i18n: true
+            required: false
+            summary: "{{name}} – {{role}}"
+            fields:
+              - name: name
+                label: Name
+                widget: string
+                i18n: true
+                required: false
+              - name: role
+                label: Role
+                widget: string
+                i18n: true
+                required: false
+              - name: image
+                label: Photo
+                widget: image
+                i18n: true
+                required: false
+                media_folder: /public/team/{{filename}}
+                public_folder: /team/{{filename}}
+              - name: bio
+                label: Bio
+                widget: text
+                i18n: true
+                required: false
+              - name: email
+                label: Email
+                widget: string
+                i18n: true
+                required: false
+              - name: linkedin
+                label: LinkedIn URL
+                widget: string
+                i18n: true
+                required: false
+              - name: github
+                label: GitHub URL
+                widget: string
+                i18n: true
+                required: false
+              - name: website
+                label: Website
+                widget: string
+                i18n: true
+                required: false
+      - name: slug
+        label: Slug
+        widget: string
+        i18n: duplicate
+        unique: true
+        pattern: ["^[a-z0-9]+(-[a-z0-9]+)*$", "Use lowercase letters, digits and hyphens, e.g. my-project"]
+        hint: Used in the URL (/projetos/projeto/<slug>) and as the file name. Cannot be changed after the project is created.
+      - name: order
+        label: Order
+        widget: number
+        value_type: int
+        i18n: duplicate
+        hint: Position in the project list (1 = first).
+      # Long-form content. It is HTML today, so a plain text field is used to
+      # keep it exactly as written (a Markdown/rich text editor could rewrite it).
+      - name: body
+        label: Body (HTML)
+        widget: text
+        i18n: true

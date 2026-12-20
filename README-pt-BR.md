@@ -141,6 +141,7 @@ src/
 │   ├── ui/              # Componentes UI básicos
 │   ├── content/         # Componentes específicos de conteúdo
 │   └── translation/     # Utilitários de tradução
+├── content/             # Conteúdo dos projetos: um JSON por projeto por idioma
 ├── context/             # Contextos React (Theme, Language)
 ├── core/                # Utilitários centrais
 ├── hooks/               # Hooks React customizados
@@ -152,6 +153,8 @@ src/
 ├── services/            # Serviços de API e busca de dados
 ├── theme/               # Configuração de tema
 └── utils/               # Funções utilitárias
+
+public/admin/            # Painel de conteúdo (Sveltia CMS), aberto em /admin/index.html
 ```
 
 ### Scripts de Desenvolvimento

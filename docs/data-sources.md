@@ -15,8 +15,23 @@ Mock Service Worker (MSW) intercepts API requests at the network level and retur
 Mock data is defined in the following files:
 
 - `src/mocks/mockBlogPosts.ts` - Blog post data
-- `src/mocks/mockProjects.ts` - Project data
+- `src/mocks/mockProjects.ts` - Loads project data from `src/content/projects/`
 - `src/mocks/handlers.ts` - MSW request handlers
+
+### Project Content and the Admin Panel
+
+Projects are stored as one JSON file per project per language:
+
+```
+src/content/projects/
+├── pt/<slug>.json
+├── en/<slug>.json
+└── es/<slug>.json
+```
+
+Each file holds the whole project, including the long-form HTML in `body`, its `slug` (used in the URL `/projetos/projeto/<slug>`) and its `order` in the project list. `mockProjects.ts` and `slugUtils.ts` read every file in this folder automatically, so adding a project only means adding its three files.
+
+These files are edited through the content panel at `/admin` ([Sveltia CMS](https://sveltiacms.app/), configured in `public/admin/config.yml`). The panel commits to the branch set in that file. `src/content/` is listed in `.prettierignore` because the panel does not follow Prettier formatting. `src/__tests__/projectsContent.spec.ts` and `src/__tests__/adminConfig.spec.ts` check that the files and the panel config stay consistent.
 
 ### Checking Data Source Status
 

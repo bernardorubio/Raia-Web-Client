@@ -7,6 +7,14 @@ backend:
   name: github
   repo: bernardorubio/Raia-Web-Client
   branch: feature/painel-conteudo
+  # Commit messages in the repo's Conventional Commits style.
+  commit_messages:
+    create: 'feat(content): add "{{slug}}"'
+    update: 'feat(content): update "{{slug}}"'
+    delete: 'feat(content): remove "{{slug}}"'
+    uploadMedia: 'feat(content): upload "{{path}}"'
+    updateMedia: 'feat(content): update "{{path}}"'
+    deleteMedia: 'feat(content): remove "{{path}}"'
 
 # Default media location. Each collection below sets its own folders.
 media_folder: /public/uploads

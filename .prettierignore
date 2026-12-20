@@ -3,3 +3,7 @@ dist/
 public/
 *.log
 *.md
+
+# Project content is saved by the CMS panel (/admin), which does not
+# follow Prettier formatting.
+src/content/

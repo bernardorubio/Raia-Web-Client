@@ -18,13 +18,8 @@ export function titleToSlug(title: string): string {
   );
 }
 
-/**
- * Project ids and slugs, read from src/content/projects/<lang>/<slug>.json.
- * Only the "id" and "slug" fields are imported (not the whole project).
- * The "?project-index" query makes Vite treat these as separate modules
- * from the ones mockProjects.ts loads, so the full project data (body,
- * meta, etc.) does not end up in the main bundle.
- */
+// Project ids and slugs from src/content/projects. The query loads only these
+// two fields, so the full project data stays out of the main bundle.
 const projectIdFiles = import.meta.glob<string>(
   '../content/projects/*/*.json',
   { eager: true, import: 'id', query: '?project-index' }
@@ -39,8 +34,8 @@ const projectIdBySlug: Record<string, string> = {};
 for (const [path, id] of Object.entries(projectIdFiles)) {
   const slug = projectSlugFiles[path];
   if (id && slug) {
-    projectSlugById[id] ??= slug;
-    projectIdBySlug[slug] ??= id;
+    if (!projectSlugById[id]) projectSlugById[id] = slug;
+    if (!projectIdBySlug[slug]) projectIdBySlug[slug] = id;
   }
 }
 
